@@ -2,6 +2,27 @@
 
 De-a lungul primului an de activitate al departamentului de IT, am adunat foarte multe componente. De multe ori acestea au fost rescrise peste cele vechi si au acumulat multe linii de cod redundate, clase de css nefolosite sau javascript mult prea complex.
 
+Sa luam de exemplu aceasta secventa de cod din headerul de la site-ul EO8:
+```
+    <nav class = "navbar level custom">
+      <div class = "navbar-brand level-left">
+        <div class = "navbar-item">
+```
+
+In necunostinta de cauza, am adaugat clasa [level](https://bulma.io/documentation/layout/level/) la [navbar](https://bulma.io/documentation/components/navbar/) pentru a putea pozitiona logo-ul la stanga si meniul la dreapta, desi existau deja clasele [navbar-start si navbar-end](https://bulma.io/documentation/components/navbar/#navbar-start-and-navbar-end) care faceau acelasi lucru.
+
+De asemenea clasa custom:
+
+```
+.custom {
+  min-height: 15vh;
+  background-color: var(--color1);
+  transition: 1s all;
+}
+```
+
+Poate fi aplicata direct pe navbar. De asemenea variabilele de culori de CSS default nu sunt foarte descriptive. De acum vom importa variabilele din fisiere SASS.
+
 Proiectul consta in urmatorii pasi:
 
 * Vom centraliza componentele noastre in folderul de components si vom creea o librarie de componente pe care putem sa le folosim oricand
