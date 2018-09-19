@@ -90,7 +90,7 @@ Va veti creea branchul si veti lucra pe el, iar cand sunteti gata sa predati tas
 In momentul in care pull requestul vostru va fi acceptat taskul vostru va fi trecut automat in coloana Done.
 
 ## Resources
-
+* [Documentatie Sass](https://sass-lang.com/)
 * [Vue.js documentation](https://vuejs.org/v2/guide/)
 * [Documentatie IT School Vue](https://drive.google.com/file/d/0B408JYTFnKKDQzU4NnFBN1RRT28/view?usp=sharing)
 * [Bulma](https://bulma.io/)
