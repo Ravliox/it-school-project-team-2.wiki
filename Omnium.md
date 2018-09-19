@@ -1,6 +1,6 @@
 ## Project Omnium
 
-De-a lunugul primului an de activitate al departamentului de IT, am adunat foarte multe componente. De multe ori acestea au fost rescrise peste cele vechi si au acumulat multe linii de cod redundate, clase de css nefolosite sau javascript mult prea complex.
+De-a lungul primului an de activitate al departamentului de IT, am adunat foarte multe componente. De multe ori acestea au fost rescrise peste cele vechi si au acumulat multe linii de cod redundate, clase de css nefolosite sau javascript mult prea complex.
 
 Proiectul consta in urmatorii pasi:
 
