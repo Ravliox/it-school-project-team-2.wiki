@@ -8,6 +8,8 @@ Proiectul consta in urmatorii pasi:
 * Vom lua codul de componentele vechi si il vom simplifica, stergand clasele de css nefolosite, simplificand structura de HTML, vom inlocui codul javascript custom cu librarii acolo unde este posibil si vom refactoriza cat mai mult
 * Vom externaliza resursele cat mai mult: culorile se vor importa din fisierul appTheme.scss din /assets, toate imaginile vor fi puse in folderul /images si fisierele .json for fi puse in resources.
 
+Scopul acestui proiect este sa avem un template cat mai curat de fiecare data cand ne apucam de lucrat la un site. Astfel trebuie sa incercam sa pastram codul pe care il scriem cat mai optim.
+
 ## Setup Visual Studio Code si coding style
 
 Vom incepe prin a ne configura Visual Studio Code si a stabili cateva reguli de stil. In primul rand, pentru a evita liniile foarte mari (problema foarte mare pe parte de HTML datoringa nestingurilor foarte adanci) vom configura ca fisierele ce contin componentele noastra sa foloseasca **2 spatii pentru indentare in loc de 4**. 
