@@ -62,7 +62,7 @@ Workflow-ul obisnuit de lucru va fi urmatorul:
 
 [[/images/commit.png|Commit]]
 
-[[/images/commit.png|Push]]
+[[/images/push.png|Push]]
 
 ## GitHub Projects
 
