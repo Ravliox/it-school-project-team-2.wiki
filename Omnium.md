@@ -1,4 +1,12 @@
-Welcome to the omnium wiki!
+## Project Omnium
+
+De-a lunugul primului an de activitate al departamentului de IT, am adunat foarte multe componente. De multe ori acestea au fost rescrise peste cele vechi si au acumulat multe linii de cod redundate, clase de css nefolosite sau javascript mult prea complex.
+
+Proiectul consta in urmatorii pasi:
+
+* Vom centraliza componentele noastre in folderul de components si vom creea o librarie de componente pe care putem sa le folosim oricand
+* Vom lua codul de componentele vechi si il vom simplifica, stergand clasele de css nefolosite, simplificand structura de HTML, vom inlocui codul javascript custom cu librarii acolo unde este posibil si vom refactoriza cat mai mult
+* Vom externaliza resursele cat mai mult: culorile se vor importa din fisierul appTheme.scss din /assets, toate imaginile vor fi puse in folderul /images si fisierele .json for fi puse in resources.
 
 ## Setup Visual Studio Code si coding style
 
