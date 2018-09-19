@@ -8,7 +8,9 @@ Proiectul consta in urmatorii pasi:
 * Vom lua codul de componentele vechi si il vom simplifica, stergand clasele de css nefolosite, simplificand structura de HTML, vom inlocui codul javascript custom cu librarii acolo unde este posibil si vom refactoriza cat mai mult
 * Vom externaliza resursele cat mai mult: culorile se vor importa din fisierul appTheme.scss din /assets, toate imaginile vor fi puse in folderul /images si fisierele .json for fi puse in resources.
 
-Scopul acestui proiect este sa avem un template cat mai curat de fiecare data cand ne apucam de lucrat la un site. Astfel trebuie sa incercam sa pastram codul pe care il scriem cat mai optim.
+Scopul acestui proiect este sa avem un template cat mai curat de fiecare data cand ne apucam de lucrat la un site. Astfel trebuie sa incercam sa pastram codul pe care il scriem cat mai optim. Dupa ce vom termina de lucrat la componente, acest repository va ramane nemodificat cu exceptia bug fixing-ului si a adaugarii de noi componente. 
+
+Cand vom incepe lucrul pentru un site vom clona acest repository si toate customizarile le vom face intr-un repository nou.
 
 ## Setup Visual Studio Code si coding style
 
