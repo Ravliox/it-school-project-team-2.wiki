@@ -117,6 +117,6 @@ In momentul in care pull requestul vostru va fi acceptat taskul vostru va fi tre
 * [Bulma](https://bulma.io/)
 * [Buefy (Componente de Bulma cu JavaScript incluse)](https://buefy.github.io/#/)
 * [Vue Resource (pentru calluri HTTP)](https://github.com/pagekit/vue-resource)
-* [https://github.com/Ravliox/eestec-sites](Repository cu codul de la toate site-urile noastre)
+[https://github.com/Ravliox/eestec-sites](Repository cu codul de la toate site-urile noastre)
 
 Aveti dependintele deja introduce in package.json. Trebuie doar sa dati `npm install` dupa ce dati `git clone`.
