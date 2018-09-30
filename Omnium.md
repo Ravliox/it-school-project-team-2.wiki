@@ -61,7 +61,7 @@ Ne amintim faptul ca lucrul pe Git se rezuma la a creea branchuri din proiect si
 
 Pentru inceput vom deschide un folder in VS Code si vom deschide consola folosind combinatia de taste CTRL + ~ si vom rula comanda 
 
-`git clone https://github.com/Ravliox/beer-me-up`
+`git clone https://github.com/Ravliox/omnium`
 
 Acum ca am clonat proiectul putem face urmatoarele actiuni pe el:
 
