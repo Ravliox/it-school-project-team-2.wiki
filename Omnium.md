@@ -101,6 +101,9 @@ Workflow-ul obisnuit de lucru va fi urmatorul:
 
 Vom folosi o metoda noua pentru a managui taskurile folosind GitHub projects. Pe sectiunea Issues aveti taskurile descrise in detaliu. Veti intra pe taskul pe care il doriti si la sectiunea _Assignees_ veti selecta userul vostru.
 
+[[/images/asign.png|Asign]]
+
+
 Pe sectiunea de projects veti vedea schema actuala a proiectului impartite pe 3 coloane: To DO(taskurile care nu au fost inca incepute ), In Progress si Done. In momentul in care va veti asigna un task, va trebui sa le mutati (dand click si tragand cardurile) de pe board din coloana To DO in coloana in progress.
 
 Va veti creea branchul si veti lucra pe el, iar cand sunteti gata sa predati taskul veti face pull request, iar in descrierea pull requestului veti scrie resolve #numar_task astfel:
