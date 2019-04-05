@@ -29,7 +29,7 @@ Workflow-ul obisnuit de lucru va fi urmatorul:
 
 * Veti da checkout pe acel branch deschizand din noul meniul de comenzi si scriind Git checkout si selectand branchul vostru
 
-<img src = "./images/stage.png">
+<img src = "./images/checkout.png">
 
 * Veti face modificari, si pe sectiunea de version control le veti verifica, le veti da stage si commit, urmat de push.
 
