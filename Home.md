@@ -39,6 +39,8 @@ Workflow-ul obisnuit de lucru va fi urmatorul:
 
 <img src = "./images/commit.png">
 
+<img src = "./images/push.png">
+
 * Daca reluati lucrul dupa o perioada mai lunga de timp nu uitati sa dati un pull from master, in cazul in care apar conflicte.
 
 ## GitHub Projects
