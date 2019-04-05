@@ -1,67 +1,12 @@
-## Project Omnium
-
-De-a lungul primului an de activitate al departamentului de IT, am adunat foarte multe componente. De multe ori acestea au fost rescrise peste cele vechi si au acumulat multe linii de cod redundate, clase de css nefolosite sau javascript mult prea complex.
-
-Sa luam de exemplu aceasta secventa de cod din headerul de la site-ul EO8:
-```
-    <nav class = "navbar level custom">
-      <div class = "navbar-brand level-left">
-        <div class = "navbar-item">
-```
-
-In necunostinta de cauza, am adaugat clasa [level](https://bulma.io/documentation/layout/level/) la [navbar](https://bulma.io/documentation/components/navbar/) pentru a putea pozitiona logo-ul la stanga si meniul la dreapta, desi existau deja clasele [navbar-start si navbar-end](https://bulma.io/documentation/components/navbar/#navbar-start-and-navbar-end) care faceau acelasi lucru.
-
-De asemenea clasa custom:
-
-```
-.custom {
-  min-height: 15vh;
-  background-color: var(--color1);
-  transition: 1s all;
-}
-```
-
-Poate fi aplicata direct pe navbar. De asemenea variabilele de culori de CSS default nu sunt foarte descriptive. De acum vom importa variabilele din fisiere SASS.
-
-Proiectul consta in urmatorii pasi:
-
-* Vom centraliza componentele noastre in folderul de components si vom creea o librarie de componente pe care putem sa le folosim oricand
-* Vom lua codul de componentele vechi si il vom simplifica, stergand clasele de css nefolosite, simplificand structura de HTML, vom inlocui codul javascript custom cu librarii acolo unde este posibil si vom refactoriza cat mai mult
-* Vom externaliza resursele cat mai mult: culorile se vor importa din fisierul appTheme.scss din /assets, toate imaginile vor fi puse in folderul /images si fisierele .json for fi puse in resources.
-
-Scopul acestui proiect este sa avem un template cat mai curat de fiecare data cand ne apucam de lucrat la un site. Astfel trebuie sa incercam sa pastram codul pe care il scriem cat mai optim. Dupa ce vom termina de lucrat la componente, acest repository va ramane nemodificat cu exceptia bug fixing-ului si a adaugarii de noi componente. 
-
-Cand vom incepe lucrul pentru un site vom clona acest repository si toate customizarile le vom face intr-un repository nou.
-
-## Setup Visual Studio Code si coding style
-
-Vom incepe prin a ne configura Visual Studio Code si a stabili cateva reguli de stil. In primul rand, pentru a evita liniile foarte mari (problema foarte mare pe parte de HTML datoringa nestingurilor foarte adanci) vom configura ca fisierele ce contin componentele noastra sa foloseasca **2 spatii pentru indentare in loc de 4**. 
-
-Pentru a face asta global va trebui sa configuram settings.json pentru a seta indentarea pentru fisierele de tip ".vue" la 2 spatii:
-
-[[/images/settings.png|Settings]]
-
-Dupa care vom cauta setarea _editor.tabsize_ si vom da edit pe ea pentru a putea copia urmatorul obiect JSON in fereastra din dreapta:
-
-    "[vue]": {
-        "editor.insertSpaces": true,
-        "editor.tabSize": 2,
-        "editor.autoIndent": false
-    }
-
-**ATENTIE!** Daca avem deja un obiect in fereastra din dreapta va trebui sa punem virgula dupa el inainte sa adaugam setarea noastra.
-
-[[/images/vueindent.png|Vue Indent]]
-
-Ca si coding style vom pastra cele invatate la curs, un indent per nivel in HTML, un indent per nivel de block in JS si un indent per proprietate CSS. Pentru variabile vom folosi Camel Case( ex: namingStyle ).
-
 ## VS Code and Git
 
 Ne amintim faptul ca lucrul pe Git se rezuma la a creea branchuri din proiect si a merge-ui branchurile in master. Nu vom adauga niciodata schimbari pe master direct.
 
-Pentru inceput vom deschide un folder in VS Code si vom deschide consola folosind combinatia de taste CTRL + ~ si vom rula comanda 
+Pentru inceput vom apasa combinatia de taste CTRL+SHIT+P si vom cauta *git clone*
 
-`git clone https://github.com/Ravliox/omnium`
+![git-clone](/images/git-clone.png)
+
+Vom apasa ENTER si vom introduce linkul catre repository-ul nostru. Dupa cateva momente repository-ul va fi clonat si ne va aparea un prompts in dreapta jos 'Open Repository'. Vom da click pe el si VS Code-ul se va deschide automat in folderul clonat.
 
 Acum ca am clonat proiectul putem face urmatoarele actiuni pe el:
 
