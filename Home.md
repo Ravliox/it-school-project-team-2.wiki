@@ -60,9 +60,9 @@ Vom folosi o metoda noua pentru a managui taskurile folosind GitHub projects. In
 boardul (issue boardul deja este facut in repository-ul vostru. Trebuie doar sa il asignati taskurilor).
 
 <p align="center">
-    <img src = "./issue1.PNG">
-    <img src = "./issue2.PNG">
-    <img src = "./asign.png">
+    <img src = "./images/issue1.PNG">
+    <img src = "./images/issue2.PNG">
+    <img src = "./images/asign.png">
 </p>
 
 Pe sectiunea de projects veti vedea schema actuala a proiectului impartite pe 3 coloane: To DO(taskurile care nu au fost inca incepute ), In Progress si Done. In momentul in care va veti asigna un task, va trebui sa le mutati (dand click si tragand cardurile) de pe board din coloana To DO in coloana in progress.
