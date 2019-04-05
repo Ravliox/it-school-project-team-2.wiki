@@ -4,7 +4,7 @@ Ne amintim faptul ca lucrul pe Git se rezuma la a creea branchuri din proiect si
 
 Pentru inceput vom apasa combinatia de taste CTRL+SHIT+P si vom cauta *git clone*
 
-![git-clone](/images/git-clone.png)
+<img src = "./images/git-clone.png">
 
 Vom apasa ENTER si vom introduce linkul catre repository-ul nostru. Dupa cateva momente repository-ul va fi clonat si ne va aparea un prompts in dreapta jos 'Open Repository'. Vom da click pe el si VS Code-ul se va deschide automat in folderul clonat.
 
