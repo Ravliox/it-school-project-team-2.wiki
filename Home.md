@@ -28,6 +28,7 @@ Workflow-ul obisnuit de lucru va fi urmatorul:
 </p>
 
 * Veti folosi combinatia de taste CTRL + Shift + P pentru a deschide meniul de comenzi din VS Code, in care veti scrie Git fetch.
+
 <p align="center">
     <img src = "./images/fetch.png">
 <p>
@@ -37,6 +38,7 @@ Workflow-ul obisnuit de lucru va fi urmatorul:
 <p align="center">
     <img src = "./images/checkout.png">
 </p>
+
 * Veti face modificari, si pe sectiunea de version control le veti verifica, le veti da stage si commit, urmat de push.
 
 <p align="center">
