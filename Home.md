@@ -4,7 +4,9 @@ Ne amintim faptul ca lucrul pe Git se rezuma la a creea branchuri din proiect si
 
 Pentru inceput vom apasa combinatia de taste CTRL+SHIT+P si vom cauta *git clone*
 
-<img src = "./images/git-clone.png">
+<p align="center">
+    <img src = "./images/git-clone.png">
+</p>
 
 Vom apasa ENTER si vom introduce linkul catre repository-ul nostru. Dupa cateva momente repository-ul va fi clonat si ne va aparea un prompts in dreapta jos 'Open Repository'. Vom da click pe el si VS Code-ul se va deschide automat in folderul clonat.
 
@@ -21,17 +23,23 @@ Workflow-ul obisnuit de lucru va fi urmatorul:
 
 * Veti creea un branch nou:
 
-<img src = "./images/newbranch.png">
+<p align="center">
+    <img src = "./images/newbranch.png">
+</p>
 
 * Veti folosi combinatia de taste CTRL + Shift + P pentru a deschide meniul de comenzi din VS Code, in care veti scrie Git fetch.
-
-<img src = "./images/fetch.png">
+<p align="center">
+    <img src = "./images/fetch.png">
+<p>
 
 * Veti da checkout pe acel branch deschizand din noul meniul de comenzi si scriind Git checkout si selectand branchul vostru
 
-<img src = "./images/checkout.png">
-
+<p align="center">
+    <img src = "./images/checkout.png">
+</p>
 * Veti face modificari, si pe sectiunea de version control le veti verifica, le veti da stage si commit, urmat de push.
+
+<p align="center">
 
 <img src = "./images/vsc.PNG">
 
@@ -41,14 +49,19 @@ Workflow-ul obisnuit de lucru va fi urmatorul:
 
 <img src = "./images/push.png">
 
+</p>
 * Daca reluati lucrul dupa o perioada mai lunga de timp nu uitati sa dati un pull from master, in cazul in care apar conflicte.
 
 ## GitHub Projects
 
-Vom folosi o metoda noua pentru a managui taskurile folosind GitHub projects. Pe sectiunea Issues aveti taskurile descrise in detaliu. Veti intra pe taskul pe care il doriti si la sectiunea _Assignees_ veti selecta userul vostru.
+Vom folosi o metoda noua pentru a managui taskurile folosind GitHub projects. In faza de analiza a proiectului vostru veti intra pe sectiunea *Issues* unde va veti defini taskurile. La fiecare issue ii veti da un titlu si o scurta descriere, dupa care ii veti seta
+boardul (issue boardul deja este facut in repository-ul vostru. Trebuie doar sa il asignati taskurilor).
 
-[[/images/asign.png|Asign]]
-
+<p align="center">
+    <img src = "./issue1.PNG">
+    <img src = "./issue2.PNG">
+    <img src = "./asign.png">
+</p>
 
 Pe sectiunea de projects veti vedea schema actuala a proiectului impartite pe 3 coloane: To DO(taskurile care nu au fost inca incepute ), In Progress si Done. In momentul in care va veti asigna un task, va trebui sa le mutati (dand click si tragand cardurile) de pe board din coloana To DO in coloana in progress.
 
