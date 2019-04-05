@@ -21,26 +21,25 @@ Workflow-ul obisnuit de lucru va fi urmatorul:
 
 * Veti creea un branch nou:
 
+<img src = "./images/newbranch.png">
+
 * Veti folosi combinatia de taste CTRL + Shift + P pentru a deschide meniul de comenzi din VS Code, in care veti scrie Git fetch.
+
+<img src = "./images/fetch.png">
 
 * Veti da checkout pe acel branch deschizand din noul meniul de comenzi si scriind Git checkout si selectand branchul vostru
 
+<img src = "./images/stage.png">
+
 * Veti face modificari, si pe sectiunea de version control le veti verifica, le veti da stage si commit, urmat de push.
 
+<img src = "./images/vsc.PNG">
+
+<img src = "./images/stage.png">
+
+<img src = "./images/commit.png">
+
 * Daca reluati lucrul dupa o perioada mai lunga de timp nu uitati sa dati un pull from master, in cazul in care apar conflicte.
-
-
-[[/images/newbranch.png|New Branch]]
-
-[[/images/fetch.png|Fetch]]
-
-[[/images/checkout.png|Checkout]]
-
-[[/images/stage.png|Stage]]
-
-[[/images/commit.png|Commit]]
-
-[[/images/push.png|Push]]
 
 ## GitHub Projects
 
