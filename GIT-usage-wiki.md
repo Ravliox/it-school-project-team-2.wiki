@@ -77,7 +77,7 @@ In momentul in care pull requestul vostru va fi acceptat taskul vostru va fi tre
 ## Resources
 * [Documentatie Sass](https://sass-lang.com/)
 * [Vue.js documentation](https://vuejs.org/v2/guide/)
-* [Documentatie IT School Vue](https://drive.google.com/file/d/0B408JYTFnKKDQzU4NnFBN1RRT28/view?usp=sharing)
+* [Documentatie IT School Vue](https://docs.google.com/document/d/1MmeZdXT7xkAVm3nzEnsS4-eOhydbYAc44Xok8bYz3Fg/edit?usp=sharing)
 * [Bulma](https://bulma.io/)
 * [Buefy (Componente de Bulma cu JavaScript incluse)](https://buefy.github.io/#/)
 * [Vue Resource (pentru calluri HTTP)](https://github.com/pagekit/vue-resource)
