@@ -61,7 +61,7 @@ boardul (issue boardul deja este facut in repository-ul vostru. Trebuie doar sa 
 
 <p align="center">
     <img src = "./images/issue1.PNG">
-    <img src = "./images/issue2.PNG">
+    <img src = "./images/issue2.png">
     <img src = "./images/asign.png">
 </p>
 
