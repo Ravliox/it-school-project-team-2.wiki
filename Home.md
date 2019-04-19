@@ -75,6 +75,87 @@ Va veti creea branchul si veti lucra pe el, iar cand sunteti gata sa predati tas
 
 In momentul in care pull requestul vostru va fi acceptat taskul vostru va fi trecut automat in coloana Done.
 
+## Conflicte
+
+Uneori se intampla sa avem conflicte la pull request astfel:
+
+<p align="center">
+    <img src = "./images/conflict1.PNG">
+</p>
+
+Conflictele apar atunci cand cod adaugat de tine se afla in conflict cu varianta actuala a programului. De exemplu:
+
+In fisierul App.vue avem urmatoarea linie de cod:
+
+```
+<p class = "text">
+    Marian
+</p>
+```
+
+Vin doi programatori Isabela si Francesco, isi fac fiecare cate un branch pe care modifica linia din interiorul tagurilor _p_:
+
+Isabela:
+
+```
+<p class = "text">
+    Isabela
+</p>
+```
+
+Francesco: 
+
+```
+<p class = "text">
+    Francesco
+</p>
+```
+
+Isabela este prima care da pull request. Iar branchul master este actualizat cu schimbarea _Marian -> Isabela_ la linia respectiva. Dar urmeaza si ca Francesco sa dea pull request si ii va aparea un conflict. Acest lucru se datoreaza faptului ca schimbarea pe care o aduce Francesco este _Marian -> Franceso_. Dar pe GitHub _Marian_ nu mai exista, a fost actualizat cu _Isabela_ deja. Git-ul vede faptul Francesco incearca sa schimbe o linie de cod care a fost actualizata inainte de varianta actuala a branchului sau si spune STOP, conflict.
+
+Conflictele sunt un fenomen inevitabil oricat de clean am lucra (asta nu inseamna ca nu trebuie sa avem grija cum lucram), dar din fericire sunt in 90% din cazuri usor de reparat. Acestea se rezolva pe branchurile voastre locale, urmand sa actualizam branchul online cu conflictul rezolvat. 
+
+Voi incepe prin a da checkout pe branchul caruia doresc sa ii fac pull request. Dupa care voi dai **pull** de pe master-ul de pe repository-ul online:
+
+<p align="center">
+    <img src = "./images/conflict2.PNG">
+    <img src = "./images/conflict3.PNG">
+    <img src = "./images/conflict4.PNG">
+</p>
+
+In stanga jos va aparea urmatorul prompt:
+
+<p align="center">
+    <img src = "./images/conflict5.PNG">
+</p>
+
+Iar in sectiunea de Source Control unde de obicei dam stage vom vedea urmatoarea:
+
+<p align="center">
+    <img src = "./images/conflict6.PNG">
+</p>
+
+In _Merge Changes_ vom vedea niste fisere marcate cu un _C_ albastru. Acelea sunt fiserele ce au conflicte. Daca voi da click pe ele, Visual Studio Code imi va deschide fisierul cu zona cu conflicte marcata vizual:
+
+<p align="center">
+    <img src = "./images/conflict7.PNG">
+</p>
+
+Zona cu gri sunt ce se afla pe branchul **nostru**, iar ce e cu albastru este ce vine de pe **master**. Observati ca deasupra zonei colorate avem un meniu cu urmatoarele optiuni
+
+* **Accept Current Change** Va mergui branchurile pastrand ce ati scris voi pe branch
+* **Accept Incoming change** Va sterge ce ati facut voi si va adauga schimbarile de pe master in proiectul vostru
+* **Accept Both changes** Va pastra ambele schimbari si ce ati scris voi si ce vine de pe master. Cel mai probabil aici va trebuie sa refaceti formatarea sau sa adaugat virgule lipsa, sa stergeti taguri duplicate etc.
+* **Compare Changes** Va deschide o interfata unde va pune ambele schimbari side-by-side
+
+Aici ne vom gandi ce exact dorim. Daca ambele schimbari si cea ce vine de pe master si a noastra trebuie sa ajunga in codul final, vom selecta  **Accept Both changes**. Daca doar una trebuie atunci vom selecta care dintre ele. Dupa ce rezolvam facem stage la fisiere cum faceam inainte:
+
+<p align="center">
+    <img src = "./images/conflict8.PNG">
+</p>
+
+Dupa care vom da push si vom observa ca suntem liberi sa facem pull requestul.
+
 ## Resources
 * [Documentatie Sass](https://sass-lang.com/)
 * [Vue.js documentation](https://vuejs.org/v2/guide/)
