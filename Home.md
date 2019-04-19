@@ -148,7 +148,7 @@ Zona cu gri este ce se afla pe branchul **nostru**, iar ce e cu albastru este ce
 * **Accept Both changes** Va pastra ambele schimbari si ce ati scris voi si ce vine de pe master. Cel mai probabil aici va trebuie sa refaceti formatarea sau sa adaugat virgule lipsa, sa stergeti taguri duplicate etc.
 * **Compare Changes** Va deschide o interfata unde va pune ambele schimbari side-by-side
 
-Aici ne vom gandi ce exact dorim. Daca ambele schimbari si cea ce vine de pe master si a noastra trebuie sa ajunga in codul final, vom selecta  **Accept Both changes**. Daca doar una trebuie atunci vom selecta care dintre ele. Dupa ce rezolvam facem stage la fisiere cum faceam inainte:
+Aici ne vom gandi ce exact dorim. Daca ambele si cea ce vine de pe master si a noastra trebuie sa ajunga in codul final, vom selecta  **Accept Both changes**. Daca doar una trebuie atunci vom selecta care dintre ele. Dupa ce rezolvam facem stage la fisiere cum faceam inainte:
 
 <p align="center">
     <img src = "./images/conflict8.PNG">
