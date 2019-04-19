@@ -93,7 +93,7 @@ In fisierul App.vue avem urmatoarea linie de cod:
 </p>
 ```
 
-Vin doi programatori Isabela si Francesco, isi fac fiecare cate un branch pe care modifica linia din interiorul tagurilor _p_:
+Vin doi programatori Isabela si Francesco, isi fac fiecare cate un branch ce modifica linia din interiorul tagurilor _p_:
 
 Isabela:
 
@@ -111,7 +111,7 @@ Francesco:
 </p>
 ```
 
-Isabela este prima care da pull request. Iar branchul master este actualizat cu schimbarea _Marian -> Isabela_ la linia respectiva. Dar urmeaza si ca Francesco sa dea pull request si ii va aparea un conflict. Acest lucru se datoreaza faptului ca schimbarea pe care o aduce Francesco este _Marian -> Franceso_. Dar pe GitHub _Marian_ nu mai exista, a fost actualizat cu _Isabela_ deja. Git-ul vede faptul Francesco incearca sa schimbe o linie de cod care a fost actualizata inainte de varianta actuala a branchului sau si spune STOP, conflict.
+Isabela este prima care da pull request. Branchul master este actualizat cu schimbarea _Marian -> Isabela_ la linia respectiva. Dar urmeaza si ca Francesco sa dea pull request si ii va aparea un conflict. Acest lucru se datoreaza faptului ca schimbarea pe care o aduce Francesco este _Marian -> Franceso_. Dar pe GitHub _Marian_ nu mai exista, a fost actualizat cu _Isabela_ deja. Git-ul vede faptul Francesco incearca sa schimbe o linie de cod care a fost actualizata inainte de varianta actuala a branchului lui si spune STOP, conflict.
 
 Conflictele sunt un fenomen inevitabil oricat de clean am lucra (asta nu inseamna ca nu trebuie sa avem grija cum lucram), dar din fericire sunt in 90% din cazuri usor de reparat. Acestea se rezolva pe branchurile voastre locale, urmand sa actualizam branchul online cu conflictul rezolvat. 
 
