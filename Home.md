@@ -118,9 +118,9 @@ Conflictele sunt un fenomen inevitabil oricat de clean am lucra (asta nu inseamn
 Voi incepe prin a da checkout pe branchul caruia doresc sa ii fac pull request. Dupa care voi dai **pull** de pe master-ul de pe repository-ul online:
 
 <p align="center">
-    <img src = "./images/conflict2.PNG">
-    <img src = "./images/conflict3.PNG">
-    <img src = "./images/conflict4.PNG">
+    <img src = "./images/conflict2.png">
+    <img src = "./images/conflict3.png">
+    <img src = "./images/conflict4.png">
 </p>
 
 In stanga jos va aparea urmatorul prompt:
