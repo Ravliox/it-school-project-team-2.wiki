@@ -141,7 +141,7 @@ In _Merge Changes_ vom vedea niste fisere marcate cu un _C_ albastru. Acelea sun
     <img src = "./images/conflict7.PNG">
 </p>
 
-Zona cu gri sunt ce se afla pe branchul **nostru**, iar ce e cu albastru este ce vine de pe **master**. Observati ca deasupra zonei colorate avem un meniu cu urmatoarele optiuni
+Zona cu gri este ce se afla pe branchul **nostru**, iar ce e cu albastru este ce vine de pe **master**. Observati ca deasupra zonei colorate avem un meniu cu urmatoarele optiuni
 
 * **Accept Current Change** Va mergui branchurile pastrand ce ati scris voi pe branch
 * **Accept Incoming change** Va sterge ce ati facut voi si va adauga schimbarile de pe master in proiectul vostru
