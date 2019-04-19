@@ -123,7 +123,7 @@ Voi incepe prin a da checkout pe branchul caruia doresc sa ii fac pull request. 
     <img src = "./images/conflict4.png">
 </p>
 
-In stanga jos va aparea urmatorul prompt:
+In dreapta jos va aparea urmatorul prompt:
 
 <p align="center">
     <img src = "./images/conflict5.PNG">
